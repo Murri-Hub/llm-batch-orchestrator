@@ -1,0 +1,19 @@
+strategy    limit   wall s   req/s  speedup   ok  fail  retries  peak  call p95
+-------------------------------------------------------------------------------
+sequential      1     3.71    32.3     1.0x  120     0        7     1     0.150
+asyncio         2     2.06    58.1     1.8x  120     0        7     2     0.150
+asyncio         5     1.03   115.9     3.6x  120     0       43     5     0.096
+asyncio        10     0.86   139.3     4.3x  120     0       61    10     0.095
+asyncio        25     0.86   139.3     4.3x  120     0       69    25     0.151
+asyncio        50     0.86   139.8     4.3x  120     0       68    50     0.090
+threading       2     2.02    59.4     1.8x  120     0        7     2     0.150
+threading       5     1.10   109.5     3.4x  120     0       22     5     0.150
+threading      10     0.87   138.4     4.3x  120     0       33    10     0.097
+threading      25     0.87   138.2     4.3x  120     0       57    25     0.089
+threading      50     0.86   139.0     4.3x  120     0       65    46     0.090
+
+stress: 5000 requests, fast provider only, limit 1000
+strategy    limit   wall s   req/s  speedup   ok  fail  retries  peak  call p95
+-------------------------------------------------------------------------------
+asyncio      1000     0.29 17064.2        - 5000     0        0  1000     0.107
+threading    1000     0.87  5774.1        - 5000     0        0   244     0.044

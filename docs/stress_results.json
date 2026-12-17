@@ -1,0 +1,26 @@
+[
+  {
+    "strategy": "asyncio",
+    "concurrency": 1000,
+    "wall_time_s": 0.293,
+    "requests_per_s": 17064.2,
+    "speedup": 0.0,
+    "succeeded": 5000,
+    "failed": 0,
+    "retries": 0,
+    "peak_in_flight": 1000,
+    "latency_p95_s": 0.107
+  },
+  {
+    "strategy": "threading",
+    "concurrency": 1000,
+    "wall_time_s": 0.866,
+    "requests_per_s": 5774.1,
+    "speedup": 0.0,
+    "succeeded": 5000,
+    "failed": 0,
+    "retries": 0,
+    "peak_in_flight": 244,
+    "latency_p95_s": 0.044
+  }
+]
