@@ -253,7 +253,7 @@ asyncio      1000     0.29 17064.2 5000     0        0  1000     0.107
 threading    1000     0.87  5774.1 5000     0        0   244     0.044
 ```
 
-Qui asyncio è **da 3 a 4 volte più veloce** (17.000 contro 5.800 richieste/s in questa esecuzione; il rapporto varia da macchina a macchina e da esecuzione a esecuzione), perché 1000 coroutine costano molto meno di
+Qui asyncio è **da 2,5 a 4 volte più veloce** (17.000 contro 5.800 richieste/s sulla macchina di sviluppo, 4.800 contro 1.900 su Google Colab; il rapporto varia da macchina a macchina e da esecuzione a esecuzione), perché 1000 coroutine costano molto meno di
 1000 thread da creare, schedulare e fermare. Dettagli da non nascondere:
 con i thread il picco effettivo è 244 e non 1000: il sistema operativo e la creazione dei thread frenano prima del limite. Il p95 della singola chiamata di asyncio
 è invece *più alto* (0,107 s contro 0,044 s): con 1000 coroutine su un solo thread, un task pronto deve aspettare il suo turno nel loop. Quindi asyncio
