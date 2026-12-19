@@ -299,11 +299,11 @@ dato che i provider sono simulati; un provider reale riporterebbe i token effett
 ## Struttura del repository
 
 ```
-src/llm_batch_orchestrator/   libreria (+ providers/)
-tests/                        suite unittest
-docs/                         TDD.md, risultati del benchmark
-notebooks/colab_demo.ipynb    notebook di consegna per Google Colab
-pyproject.toml                pacchettizzazione Poetry, entry point `llm-batch`
+src/llm_batch_orchestrator/               libreria (+ providers/)
+tests/                                    suite unittest
+docs/                                     TDD.md, risultati del benchmark
+notebooks/llm-batch-orchestrator.ipynb    notebook di consegna per Google Colab
+pyproject.toml                            pacchettizzazione Poetry, entry point `llm-batch`
 ```
 
 Convenzioni: nomi in inglese e `snake_case` (CamelCase per le classi), type hint su tutte le funzioni pubbliche, docstring su funzioni e classi.
